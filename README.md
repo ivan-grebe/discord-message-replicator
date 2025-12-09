@@ -70,7 +70,7 @@ Your user token is invalid or expired. Get a fresh token from Discord.
 ### Messages not forwarding
 - Verify the channel ID is correct (enable Developer Mode in Discord settings)
 - Check that the webhook URL is valid
-- Ensure the bot account has access to the source channel
+- Ensure the account has access to the source channel
 
 ## Notes
 
