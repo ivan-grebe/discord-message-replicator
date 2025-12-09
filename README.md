@@ -12,7 +12,7 @@ A Discord self-bot that forwards messages from monitored channels to webhooks.
 
 ## Configuration
 
-Edit the configuration section in `personal.py`:
+Edit the configuration section in `replicator.py`:
 
 ```python
 # Your Discord user token
@@ -50,7 +50,7 @@ pip install discord.py-self
 ## Usage
 
 ```bash
-python personal.py
+python replicator.py
 ```
 
 ## Troubleshooting

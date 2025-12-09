@@ -1,6 +1,6 @@
 #!/bin/bash
-# Intended for use in a VPS.
+# Intended for use in a VPS
 pip uninstall discord discord.py -y
 pip install discord.py-self
 
-python messagereplicator.py
+python replicator.py
